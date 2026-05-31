@@ -1,0 +1,40 @@
+body{
+    width:340px;
+    padding:20px;
+    margin:0;
+    background:#0f172a;
+    color:white;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.container{
+    text-align:center;
+}
+
+h2{
+    color:#06b6d4;
+    margin-bottom:15px;
+}
+
+#url{
+    background:#1e293b;
+    padding:10px;
+    border-radius:8px;
+    font-size:12px;
+    word-break:break-all;
+    margin-bottom:15px;
+}
+
+#result{
+    padding:15px;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:bold;
+    line-height:1.6;
+}
+
+.footer{
+    margin-top:15px;
+    font-size:11px;
+    color:#94a3b8;
+}
